@@ -1,0 +1,54 @@
+redream v1.5.0 appdir=D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0
+options_read filename=D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\redream.cfg
+window_update_mode mode=windowed size=1024x576 pts
+audio_device_init latency=30.00 ms period=441 frames fifo=882 frames
+input_init
+input_register_device id=1 desc=keyboard name=keyboard
+input_register_device id=0 desc=none name=none
+video_create_context GL_RENDERER=Intel(R) UHD Graphics GL_VERSION=4.5.0 - Build 32.0.101.7088 GLSL_VERSION=4.50 - Build 32.0.101.7088
+rb_test_device_features indexes=1
+rb_test_device_features texture_fetch=1
+rb_test_device_features fragment_feedback=1
+video_init gl_version=4.5.0 - Build 32.0.101.7088 glsl_version=4.50 - Build 32.0.101.7088 size=1024x576 px
+emu_init_port port=0 dev=1 desc=keyboard
+emu_init_port port=1 dev=1 desc=keyboard
+emu_init_port port=2 dev=1 desc=keyboard
+emu_init_port port=3 dev=1 desc=keyboard
+input_finalize_port port=0 profile=name:keyboard0,deadzone:12,a:l,b:p,x:k,y:o,start:space,dpad_up:t,dpad_down:g,dpad_left:f,dpad_right:h,ljoy_up:w,ljoy_down:s,ljoy_left:a,ljoy_right:d,ltrig:[,rtrig:],turbo:f6,screenshot:f5,menu:escape
+input_finalize_port port=1 profile=name:keyboard1,deadzone:12
+input_finalize_port port=2 profile=name:keyboard2,deadzone:12
+input_finalize_port port=3 profile=name:keyboard3,deadzone:12
+verify_cache mtime=1796044036
+disc_create filename=D:\2026\2026Dreamcast\02_gdrom\x64\Release\Soulcalibur.cue
+cue_parse track=1 fad=150 secsz=2352
+cue_parse track=2 fad=600 secsz=2352
+cue_parse track=3 fad=45150 secsz=2352
+mem_init ram=00000262a6fb0000 vram=00000262a7fb0000 aram=00000262a2fa0000 boot=00000262a87b0000
+sh4_space_init base=00000262a89b0000
+serial_create opened 
+x64_backend_create use_avx=1
+x64_backend_create use_avx=1
+boot_load_rom path=D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\boot.bin
+boot_load_rom failed to open
+flash_load_rom failed to open D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\flash.bin
+bios_validate_flash resetting FLASH_PT_FACTORY
+bios_validate_flash resetting FLASH_PT_USER
+bios_validate_flash resetting FLASH_PT_GAME
+bios_validate_flash resetting FLASH_PT_UNKNOWN
+bios_override_settings region=usa lang=english bcast=ntsc time=0x90ac9508
+vmu_create initializing D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\vmu0.bin
+vmu_create initializing D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\vmu1.bin
+vmu_create initializing D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\vmu2.bin
+vmu_create initializing D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\vmu3.bin
+bios_boot using hle bootstrap
+arm7_suspend
+arm7_suspend
+arm7_reset
+window_update_mode mode=borderless fullscreen size=1920x1080 pts
+video_create_context GL_RENDERER=Intel(R) UHD Graphics GL_VERSION=4.5.0 - Build 32.0.101.7088 GLSL_VERSION=4.50 - Build 32.0.101.7088
+rb_test_device_features indexes=1
+rb_test_device_features texture_fetch=1
+rb_test_device_features fragment_feedback=1
+video_init gl_version=4.5.0 - Build 32.0.101.7088 glsl_version=4.50 - Build 32.0.101.7088 size=1920x1080 px
+options_write filename=D:\2026\2026Dreamcast\redream.x86_64-windows-v1.5.0\redream.cfg
+redream v1.5.0 shutdown complete
